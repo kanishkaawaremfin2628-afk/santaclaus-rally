@@ -11,7 +11,7 @@ A Python backtest testing the classic **Santa Claus Rally** (last 5 trading days
 - **₹1,00,000 Compounded (7 days/year):** ₹1,45,088.90
 
 ## Chart
-![Santa Claus Rally Net Returns](santa_claus.png)
+![Santa Claus Rally Net Returns](santa_claus.PNG)
 
 ## Notes & Caveats
 - Historical Yahoo Finance data for `^NSEI` covers 2007–2026 (19 completed cycles).
